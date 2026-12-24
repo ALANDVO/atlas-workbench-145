@@ -1,0 +1,14 @@
+{
+  "name": "atlas-workbench-145",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": ["packages/lang-core"],
+  "scripts": {
+    "build": "turbo build",
+    "test": "turbo test",
+    "test:lang-core": "jest packages/lang-core/src/runtime/__tests__ --config packages/lang-core/jest.config.json"
+  },
+  "devDependencies": {
+    "turbo": "^1.13.3"
+  }
+}

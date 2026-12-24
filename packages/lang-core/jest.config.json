@@ -1,0 +1,6 @@
+{
+  "preset": "ts-jest",
+  "testEnvironment": "node",
+  "rootDir": ".",
+  "testMatch": ["**/src/**/__tests__/**/*.test.ts", "**/src/**/__tests__/**/*.test.tsx"]
+}
